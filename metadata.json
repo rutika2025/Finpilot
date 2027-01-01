@@ -1,0 +1,6 @@
+{
+  "name": "FinPilot",
+  "description": "Don't just track money. Understand it. Control it. Grow it. Personal finance workspace in Indian Rupees with automatic categorization, Safe-to-Spend, Money Weather, What-If simulation, leak detection, and an interactive financial assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
